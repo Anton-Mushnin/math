@@ -1,0 +1,12 @@
+project_id = "math-trainer"
+
+[auth.email]
+enable_signup = true
+
+[auth.email.template.magic_link]
+subject = "Your Math Trainer sign-in code"
+content_path = "./supabase/templates/magic_link.html"
+
+[auth.email.template.confirmation]
+subject = "Your Math Trainer sign-in code"
+content_path = "./supabase/templates/magic_link.html"
